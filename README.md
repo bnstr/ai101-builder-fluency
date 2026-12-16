@@ -1,8 +1,10 @@
 # AI101 Builder Fluency
 
-While Bianca is doing AI Fluency for Builders, we are practicing on AI 101.
+While working through Anthropic’s Claude Forward Deployed Engineer (FDE) learning path, Bianca is putting what she learns into practice through AI 101 for All.
 
-AI 101 for All teaches curious adults 45-75+ to use AI in daily life with confidence, without feeling stupid or unsafe.
+AI 101 for All helps curious adults aged 45–75+ learn to use AI in everyday life with confidence, without feeling intimidated, left behind, or unsafe.
+
+The idea is to learn by building: turning concepts and techniques into practical exercises and lessons that people can use in their daily lives.
 
 ## What is here
 
