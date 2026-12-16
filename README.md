@@ -1,8 +1,10 @@
 # AI101 Builder Fluency
 
-While working through Anthropic’s Claude Forward Deployed Engineer (FDE) learning path, Bianca is putting what she learns into practice through AI 101 for All.
+While I am working through Anthropic’s Claude Forward Deployed Engineer (FDE) learning path, I'm putting what I learn into practice through AI 101 for All.
 
 AI 101 for All helps curious adults aged 45–75+ learn to use AI in everyday life with confidence, without feeling intimidated, left behind, or unsafe.
+
+Website: [ai101forall.com](https://ai101forall.com) · Instagram: [@ai101forall](https://www.instagram.com/ai101forall/) · YouTube: [@ai101forall](https://www.youtube.com/@ai101forall) · Facebook: [AI 101 for All](https://www.facebook.com/profile.php?id=1153586314499043)
 
 The idea is to learn by building: turning concepts and techniques into practical exercises and lessons that people can use in their daily lives.
 
