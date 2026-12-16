@@ -22,11 +22,6 @@ The idea is to learn by building: turning concepts and techniques into practical
 - Surface: IG/FB posts and YouTube videos teaching a concept.
 - Creator problem: distribution to strangers, trust, and conversion. Not production or structure.
 
-## Progress
-
-- AI Fluency: Framework & Foundations — completed Dec 14, 2026
-- AI Capabilities and Limitations — completed Dec 14, 2026
-- AI Fluency for Builders — completed Dec 15, 2026
 
 ## Principles
 
