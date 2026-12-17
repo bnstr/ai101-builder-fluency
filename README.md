@@ -8,6 +8,8 @@ Website: [ai101forall.com](https://ai101forall.com) · Instagram: [@ai101forall]
 
 The idea is to learn by building: turning concepts and techniques into practical exercises and lessons that people can use in their daily lives.
 
+Starting with Course 3 (Dec 16, 2026), the remaining courses are only accessible on Anthropic's Partner Academy (Skilljar), under a new account tied to my work email. Earlier courses were completed on the public Claude Academy.
+
 ## What is here
 
 - `exercises/` — course exercises mapped from the clinic project to AI 101
