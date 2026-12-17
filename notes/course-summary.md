@@ -11,3 +11,14 @@ Resources: resources/01-ai-weak-edges-strong-center.jpg
 Clinic Parts 1-3 + user testing mapped to AI 101 in EXERCISES-clinic-to-ai101-mapping.md. Corrections: product=workshop, gatekeeper != participant, surface=IG/FB/YouTube teaching, creator problem=distribution not structure.
 - Diligence (Dec 15): resources 13-15. Bia's AI 101 problem to solve: demos connecting AI to external apps must teach data privacy, settings location, and training-on-data status. Theirs-vs-ours diligence table + per-post checklist in mapping file; standing rule saved to MEMORY.md.
 Completed Dec 15, 2026. Quiz Q3-Q8 reviewed with Ofi: Experience Quality, Description Chain, acceptance tests, delegate implementation, weak edges Empathy/Judgment/Shipping, Diligence accountability.
+
+# Course 3: Claude Platform & Model Foundations — Summary
+Completed Dec 16, 2026 (Partner Academy; verified in Skilljar profile, no score/certificate shown). Quiz Q1–Q5 all correct first pick.
+Frame: four decisions before prompting set the quality ceiling — entry point, capability layers, model, context management.
+- Entry point first: Chat one-off, Project recurring/stable context, Artifact deliverable, Research current multi-source. Media: entry-point-selection-logic.jpg
+- Four layers, four problems: Projects carry context, Skills define procedures, Code Execution verifies computations, Memory persists continuity. Media: four-layer-model.jpg, question-to-layer-mapping.jpg
+- Model tiers are a speed–capability trade-off: Haiku structured volume, Sonnet professional default, Opus complex/high-stakes. Media: model-decision-logic.jpg
+- Context is a budget: restart, summarize, or persist before drift accumulates.
+- Variation is inherent; review is structural — every feature produces different outputs run to run.
+- Exercise: configuration cards S1–S6 matched by bottleneck word; mapped to AI 101 in exercises/configuration-cards-mapping.md. S1 corrected from full recurring workflow to Research ("last 90 days" = current information).
+Media: platform-foundations-key-takeaways.jpg
