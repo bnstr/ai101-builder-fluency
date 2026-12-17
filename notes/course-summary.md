@@ -22,3 +22,4 @@ Frame: four decisions before prompting set the quality ceiling — entry point, 
 - Variation is inherent; review is structural — every feature produces different outputs run to run.
 - Exercise: configuration cards S1–S6 matched by bottleneck word; mapped to AI 101 in exercises/configuration-cards-mapping.md. S1 corrected from full recurring workflow to Research ("last 90 days" = current information).
 Media: platform-foundations-key-takeaways.jpg
+- Applied exercise on my own work: moving the conversation to Threads — seven Project side chats with folders (AI 101 Content, Workshop Campaign, Outreach, AI Dictionary, Café Reel, FDE Path, Evals Practice), each with standing instructions, knowledge base, and session history. Feature mapping Claude → Muse and the per-thread context model are part of the lesson: exercises/configuration-cards-mapping.md and notes/the-context-bible.md.
