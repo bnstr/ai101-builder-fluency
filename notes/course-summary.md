@@ -28,3 +28,12 @@ Media: platform-foundations-key-takeaways.jpg
 Dec 17, 2026. Two axes: Model (how capable) × Effort (how thorough). Start at the default, tune effort first, switch models last. Cost rule: total cost = cost per turn × turns — clearly defined task on the cheaper model is 1 turn; long/ambiguous on the cheaper model is 6 turns vs 2 on the capable one, so the expensive turn is cheaper overall.
 - Mapped to Muse, where neither dial exists: effort = process weight and scope fences, model switching = capability-layer escalation, cheaper model = deterministic path verified by evals. Full table: exercises/model-effort-cost-tuning.md.
 - Media: effort-vs-model-tuning.jpg, cost-per-turn-vs-total-cost.jpg
+
+# Course 5: Claude Platform 101 — Summary
+Completed Dec 17, 2026. Quiz 6 of 6 (100%).
+- Agent loop: observe, decide, act until a stop condition. I own the loop and the tools; the model owns the reasoning. Exercise: my workshop campaign designed as a loop with named stop reasons (booked / declined / silent x2 / window closed / needs me) — exercises/workshop-campaign-agent-loop.md. Media: agent-loop-explained.jpg
+- Tool use: a tool is a function I define and expose; the model decides when to call it, my code executes it. Vague descriptions are the number one reason agents misfire. Not exposing a tool is also tool design. Media: tool-use.jpg
+- Tool vs skill: tools give the agent hands; skills give it judgment about where to put them.
+- Server tools are platform tools: Anthropic hosts Web Search, Web Fetch, Code Execution; my custom CLIs are the client tools. Media: built-in-server-tools.jpg
+- Context patterns: just-in-time, compaction, caching, memory — plus isolation, where subagents get fresh windows and return summaries. Media: context-management-patterns.jpg
+- Managed agents: a session is one run of an agent inside an environment; the event stream is messages in, tool calls and results out — not a while loop. Reach for managed when the loop runs too long, does too much, or must survive a hiccup. Media: managed-agent-session-event-stream.jpg, platform-101-quiz-passed.jpg
