@@ -23,3 +23,8 @@ Frame: four decisions before prompting set the quality ceiling — entry point, 
 - Exercise: configuration cards S1–S6 matched by bottleneck word; mapped to AI 101 in exercises/configuration-cards-mapping.md. S1 corrected from full recurring workflow to Research ("last 90 days" = current information).
 Media: platform-foundations-key-takeaways.jpg
 - Applied exercise on my own work: moving the conversation to Threads — seven Project side chats with folders (AI 101 Content, Workshop Campaign, Outreach, AI Dictionary, Café Reel, FDE Path, Evals Practice), each with standing instructions, knowledge base, and session history. Feature mapping Claude → Muse and the per-thread context model are part of the lesson: exercises/configuration-cards-mapping.md and notes/the-context-bible.md.
+
+# Course 4: Choosing the Right Claude Model — Summary
+Dec 17, 2026. Two axes: Model (how capable) × Effort (how thorough). Start at the default, tune effort first, switch models last. Cost rule: total cost = cost per turn × turns — clearly defined task on the cheaper model is 1 turn; long/ambiguous on the cheaper model is 6 turns vs 2 on the capable one, so the expensive turn is cheaper overall.
+- Mapped to Muse, where neither dial exists: effort = process weight and scope fences, model switching = capability-layer escalation, cheaper model = deterministic path verified by evals. Full table: exercises/model-effort-cost-tuning.md.
+- Media: effort-vs-model-tuning.jpg, cost-per-turn-vs-total-cost.jpg
