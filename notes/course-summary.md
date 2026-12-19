@@ -37,3 +37,13 @@ Completed Dec 17, 2026. Quiz 6 of 6 (100%).
 - Server tools are platform tools: Anthropic hosts Web Search, Web Fetch, Code Execution; my custom CLIs are the client tools. Media: built-in-server-tools.jpg
 - Context patterns: just-in-time, compaction, caching, memory — plus isolation, where subagents get fresh windows and return summaries. Media: context-management-patterns.jpg
 - Managed agents: a session is one run of an agent inside an environment; the event stream is messages in, tool calls and results out — not a while loop. Reach for managed when the loop runs too long, does too much, or must survive a hiccup. Media: managed-agent-session-event-stream.jpg, platform-101-quiz-passed.jpg
+
+# Course 6: Claude Code 101 — Summary
+Completed Dec 18, 2026. Quiz 5 of 5 (100%).
+- Claude Code is an agent: direct access to files, terminal, codebase; it does the work itself. The agentic loop: gather context, take action, verify results, repeat until done — with me interrupting and steering throughout. Media: agentic-loop-diagram.jpg, agentic-loop-steps.jpg, what-is-claude-code-agent.jpg
+- Context fills and auto-compacts; tools are the backbone; permission modes are an approval-gate spectrum — manual, accept edits, plan, auto. Media: context-tools-permissions.jpg, context-usage-by-category.jpg
+- CLAUDE.md is persistent project instructions, read automatically every session. In my setup that is PROJECT.md; MEMORY.md is the person layer above all projects.
+- Workflow: Explore, Plan, Code, Commit. Context first, plan measures success, commit reviews and pushes. Media: explore-plan-code-commit.jpg
+- MCP connects external tools and data — context lives outside the codebase. Connectors are the same layer as product. Media: mcp-connectors.jpg
+- Subagents run in parallel with their own context window and return a summary: the answer without the journey cluttering main context. Media: subagents-context-isolation.jpg
+- Hooks are deterministic: instructions shape behavior, hooks guarantee it. PreToolUse can block a tool call before it executes — guaranteed, not suggested. Media: hooks-why-and-events.jpg, blocking-with-pretooluse.jpg, quiz-passed-5-of-5.jpg
